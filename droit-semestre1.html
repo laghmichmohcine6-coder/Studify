@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>جامعة – شعبة القانون – السداسي الأول</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            direction: rtl;
+        }
+        .university-section {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.05);
+            margin: auto;
+            max-width: 900px;
+        }
+        .university-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        .pdf-courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .pdf-course-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .pdf-course-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: #34495e;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <section class="university-section">
+        <h2>📚 جامعة – شعبة القانون – السداسي الأول (Semestre 1)</h2>
+        <div class="pdf-courses-grid">
+            <div class="pdf-course-card">
+                <h4>📘 المدخل لدراسة علوم الاقتصاد والتدبير</h4>
+                <a href="مدخل لدراسة علوم االقتصاد والتدبير.pdf" download class="btn">📥 تحميل PDF</a>
+            </div>
+            <div class="pdf-course-card">
+                <h4>📘 مادة المدخل لدراسة العلوم السياسية</h4>
+                <a href="مادة المدخل لدراسة العلوم السياسية.pdf" download class="btn">📥 تحميل PDF</a>
+            </div>
+            <div class="pdf-course-card">
+                <h4>📘 المدخل للعلوم القانونية 1</h4>
+                <a href="المدخل للعلوم القانونية1.pdf" download class="btn">📥 تحميل PDF</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
